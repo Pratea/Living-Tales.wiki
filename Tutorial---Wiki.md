@@ -418,8 +418,6 @@ moeda/quantidade especifica.
 - Toda tela de lista com scroll aceita rolar o mouse.
 - "Voltar" descarta o que voce nao salvou explicitamente em campos de
   texto; adicionar/remover itens de lista ja salva na hora.
-- Se o jogo travar ao compilar/rodar com erro de "stale outputs", e o
-  OneDrive prendendo o build - normal, so questao de tentar de novo.
 - Nomes de terreno e de estrutura sao livres, mas evite acentos e
   caracteres especiais (o mod limpa automaticamente pra virar nome de
   arquivo, mas fica mais previsivel se voce ja usar so letras/numeros/
