@@ -8,7 +8,7 @@ skins/estruturas nas pastas certas).
 
 
 --------------------------------------------------
-* **1. ITENS DO MOD**
+**1. ITENS DO MOD**
 --------------------------------------------------
 
 - Vara de Edicao (livingtales:npc_editor)
@@ -68,7 +68,7 @@ Tudo que voce mexe dentro de uma aba e salvo automaticamente ao clicar em
 
 
 --------------------------------------------------
-3. PERFIL
+**3. PERFIL**
 --------------------------------------------------
 
 Campos livres: Profissao, Humor, Personalidade. Sao so texto, aparecem como
@@ -99,7 +99,7 @@ secao 4.
 
 
 --------------------------------------------------
-4. SERVICOS DO NPC
+**4. SERVICOS DO NPC**
 --------------------------------------------------
 
 Reune num so lugar os toggles de acesso do jogador que antes ficavam soltos
@@ -120,7 +120,7 @@ Botoes "Voltar" e "Salvar" no topo, igual as outras telas.
 
 
 --------------------------------------------------
-5. ROTINA
+**5. ROTINA**
 --------------------------------------------------
 
 Lista de "entradas de rotina" (ex: Casa, Trabalho, Inverno...). Cada entrada
@@ -168,7 +168,7 @@ fechou a tela). O mesmo bypass acontece se o NPC entrar em combate (secao
 
 
 --------------------------------------------------
-6. RELACIONAMENTO
+**6. RELACIONAMENTO**
 --------------------------------------------------
 
 Duas sub-abas:
@@ -192,7 +192,7 @@ salvo por jogador (nao e compartilhado entre jogadores diferentes).
 
 
 --------------------------------------------------
-7. QUESTS
+**7. QUESTS**
 --------------------------------------------------
 
 Lista de quests do NPC, cada uma com 9 abas de configuracao:
@@ -240,7 +240,7 @@ Isso permite montar quests do tipo "aceite com o NPC A, entregue no NPC B".
 
 
 --------------------------------------------------
-8. QUEST MANAGER
+**8. QUEST MANAGER**
 --------------------------------------------------
 
 Uma aba extra, opcional, que transforma o NPC num "balcao" de quests do
@@ -265,7 +265,7 @@ lugar do mundo carregado.
 
 
 --------------------------------------------------
-9. QUEST BOARD (MURAL DE QUESTS)
+**9. QUEST BOARD (MURAL DE QUESTS)**
 --------------------------------------------------
 
 Um bloco fisico multi-tile que qualquer jogador pode formar, sem precisar de
@@ -294,7 +294,7 @@ no momento."
 
 
 --------------------------------------------------
-10. DIALOGOS
+**10. DIALOGOS**
 --------------------------------------------------
 
 8 categorias de fala normal (clicaveis pelo jogador no menu de conversa):
@@ -329,7 +329,7 @@ nao ficar mudo - voce pode adicionar variacoes por cima.
 
 
 --------------------------------------------------
-11. INVENTARIO DO NPC
+**11. INVENTARIO DO NPC**
 --------------------------------------------------
 
 O NPC tem um inventario proprio, igual jogador: 6 slots de equipamento
@@ -353,7 +353,7 @@ proprio inventario embaixo pra arrastar itens entre os dois.
 
 
 --------------------------------------------------
-12. COMBATE
+**12. COMBATE**
 --------------------------------------------------
 
 Editor do NPC -> Combate (botao no grid principal).
@@ -385,7 +385,7 @@ Fora essas opcoes configuraveis, o NPC agora tambem:
 
 
 --------------------------------------------------
-13. SEGUIR
+**13. SEGUIR**
 --------------------------------------------------
 
 Faz o NPC te acompanhar, dando bypass total na rotina dele (incluindo
@@ -414,7 +414,7 @@ toggle de Seguir):
 
 
 --------------------------------------------------
-14. LOJA
+**14. LOJA**
 --------------------------------------------------
 
 A aba "Loja" em si pode ser desabilitada, ou so aparecer sob condicao:
@@ -556,7 +556,7 @@ As duas telas tem um botao "Abrir pasta" pra achar os arquivos rapido.
 
 
 --------------------------------------------------
-18. INTEGRACAO COM LUMERIA TERRITORIES (opcional)
+**18. INTEGRACAO COM LUMERIA TERRITORIES (opcional)**
 --------------------------------------------------
 
 So funciona se o mod Lumeria Territories estiver instalado junto. Sem ele,
@@ -631,7 +631,7 @@ moeda/quantidade especifica.
 
 
 --------------------------------------------------
-20. DICAS RAPIDAS
+**20. DICAS RAPIDAS**
 --------------------------------------------------
 
 - Toda tela de lista com scroll aceita rolar o mouse.
