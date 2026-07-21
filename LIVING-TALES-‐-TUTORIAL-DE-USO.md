@@ -1,5 +1,5 @@
 ==================================================
-LIVING TALES - TUTORIAL DE USO
+**LIVING TALES - TUTORIAL DE USO**
 ==================================================
 
 Este e um guia de referencia rapida pra configurar NPCs no mod Living Tales.
@@ -8,7 +8,7 @@ skins/estruturas nas pastas certas).
 
 
 --------------------------------------------------
-1. ITENS DO MOD
+* **1. ITENS DO MOD**
 --------------------------------------------------
 
 - Vara de Edicao (livingtales:npc_editor)
