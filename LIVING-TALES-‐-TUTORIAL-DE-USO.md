@@ -1,4 +1,6 @@
-**LIVING TALES - TUTORIAL DE USO**
+==================================================
+LIVING TALES - TUTORIAL DE USO
+==================================================
 
 Este e um guia de referencia rapida pra configurar NPCs no mod Living Tales.
 Tudo e feito em jogo, sem precisar editar arquivo nenhum (exceto pra colocar
@@ -6,7 +8,7 @@ skins/estruturas nas pastas certas).
 
 
 --------------------------------------------------
-**1. ITENS DO MOD**
+1. ITENS DO MOD
 --------------------------------------------------
 
 - Vara de Edicao (livingtales:npc_editor)
@@ -66,7 +68,7 @@ Tudo que voce mexe dentro de uma aba e salvo automaticamente ao clicar em
 
 
 --------------------------------------------------
-**3. PERFIL**
+3. PERFIL
 --------------------------------------------------
 
 Campos livres: Profissao, Humor, Personalidade. Sao so texto, aparecem como
@@ -97,7 +99,7 @@ secao 4.
 
 
 --------------------------------------------------
-**4. SERVICOS DO NPC**
+4. SERVICOS DO NPC
 --------------------------------------------------
 
 Reune num so lugar os toggles de acesso do jogador que antes ficavam soltos
@@ -118,7 +120,7 @@ Botoes "Voltar" e "Salvar" no topo, igual as outras telas.
 
 
 --------------------------------------------------
-**5. ROTINA**
+5. ROTINA
 --------------------------------------------------
 
 Lista de "entradas de rotina" (ex: Casa, Trabalho, Inverno...). Cada entrada
@@ -166,7 +168,7 @@ fechou a tela). O mesmo bypass acontece se o NPC entrar em combate (secao
 
 
 --------------------------------------------------
-**6. RELACIONAMENTO**
+6. RELACIONAMENTO
 --------------------------------------------------
 
 Duas sub-abas:
@@ -190,7 +192,7 @@ salvo por jogador (nao e compartilhado entre jogadores diferentes).
 
 
 --------------------------------------------------
-**7. QUESTS**
+7. QUESTS
 --------------------------------------------------
 
 Lista de quests do NPC, cada uma com 9 abas de configuracao:
@@ -205,8 +207,10 @@ Lista de quests do NPC, cada uma com 9 abas de configuracao:
    estacao, clima, placar, tag)
 4. Etapas - reservado pra versoes futuras (multi-etapas), ainda nao
    funcional
-5. Recompensas - item, XP, reputacao, comando, efeito, conquista, ou
-   desbloquear outra quest
+5. Recompensas - item, XP, reputacao, comando, efeito, conquista,
+   desbloquear outra quest, ou dinheiro (Cobre - conta pra estatistica
+   money_earned igual dinheiro ganho vendendo na loja; na tela do jogador
+   aparece como icones das moedas, ex: 101 Cobre vira 1 Prata + 1 Cobre)
 6. Falha - o que faz a quest falhar (tempo limite, NPC morrer, jogador
    morrer) e o que acontece quando falha (reiniciar, cancelar, bloquear pra
    sempre, reduzir reputacao)
@@ -238,7 +242,7 @@ Isso permite montar quests do tipo "aceite com o NPC A, entregue no NPC B".
 
 
 --------------------------------------------------
-**8. QUEST MANAGER**
+8. QUEST MANAGER
 --------------------------------------------------
 
 Uma aba extra, opcional, que transforma o NPC num "balcao" de quests do
@@ -263,7 +267,7 @@ lugar do mundo carregado.
 
 
 --------------------------------------------------
-**9. QUEST BOARD (MURAL DE QUESTS)**
+9. QUEST BOARD (MURAL DE QUESTS)
 --------------------------------------------------
 
 Um bloco fisico multi-tile que qualquer jogador pode formar, sem precisar de
@@ -292,7 +296,7 @@ no momento."
 
 
 --------------------------------------------------
-**10. DIALOGOS**
+10. DIALOGOS
 --------------------------------------------------
 
 8 categorias de fala normal (clicaveis pelo jogador no menu de conversa):
@@ -327,7 +331,7 @@ nao ficar mudo - voce pode adicionar variacoes por cima.
 
 
 --------------------------------------------------
-**11. INVENTARIO DO NPC**
+11. INVENTARIO DO NPC
 --------------------------------------------------
 
 O NPC tem um inventario proprio, igual jogador: 6 slots de equipamento
@@ -351,7 +355,7 @@ proprio inventario embaixo pra arrastar itens entre os dois.
 
 
 --------------------------------------------------
-**12. COMBATE**
+12. COMBATE
 --------------------------------------------------
 
 Editor do NPC -> Combate (botao no grid principal).
@@ -383,7 +387,7 @@ Fora essas opcoes configuraveis, o NPC agora tambem:
 
 
 --------------------------------------------------
-**13. SEGUIR**
+13. SEGUIR
 --------------------------------------------------
 
 Faz o NPC te acompanhar, dando bypass total na rotina dele (incluindo
@@ -392,8 +396,9 @@ dormir e vaguear) enquanto estiver seguindo.
 ACESSO
 Perfil -> Servicos do NPC -> "Aba Seguir: Sim/Nao" + preco em Cobre (0 =
 gratis, cobrado uma unica vez ao comecar a seguir) + Condicoes (secao 4).
-Com isso, aparecem as opcoes "Me siga" e "Pare de me seguir" no menu do NPC
-pro jogador.
+Com isso, aparece um botao (na aba "Conversar", nao no menu principal) que
+comeca mostrando "Me siga" e vira "Pare de me seguir" assim que voce clica -
+e o mesmo botao o tempo todo, so o texto muda.
 
 COMPORTAMENTO
 - Anda na sua velocidade normal, ou mais rapido se voce estiver correndo.
@@ -412,7 +417,7 @@ toggle de Seguir):
 
 
 --------------------------------------------------
-**14. LOJA**
+14. LOJA
 --------------------------------------------------
 
 A aba "Loja" em si pode ser desabilitada, ou so aparecer sob condicao:
@@ -443,7 +448,9 @@ PRODUTO NORMAL
   (comportamento padrao) - util quando o "item vendido" e algo que nao faz
   sentido mostrar (ex: um item de comando/estrutura), ai voce escolhe outro
   item so pra representar visualmente.
-- Item vendido + quantidade
+- Item vendido + quantidade (se tiver JEI instalado, da pra arrastar o
+  item direto da lista do JEI e soltar em cima do campo pra preencher o id
+  automatico, sem digitar)
 - Preco: um numero em Cobre (a moeda base). O campo mostra embaixo o preco
   convertido pra Platina/Ouro/Prata/Cobre automaticamente, so pra
   conferencia (ex: digitar 12550 mostra "= 1 Ouro, 25 Prata, 50 Cobre").
@@ -484,6 +491,17 @@ botao Comprar/Vender) a direita. Tem uma barra de busca acima da grade pra
 filtrar por nome, e a lista de categorias so mostra as que tem pelo menos um
 produto (ou oferta de recompra, no modo Vender) configurado - categorias
 vazias somem sozinhas.
+
+ADICIONAR EM MASSA (precisa de JEI): na lista de produtos de uma
+categoria, botao "+ Adicionar em massa (JEI)" abre uma tela com uma zona
+de soltar itens, um preco e uma quantidade (aplicados iguais a todos).
+Arraste da lista do JEI um item de cada vez pra zona - cada um vai
+entrando numa lista de itens preparados (com botao "X" pra tirar algum
+antes de confirmar). Quando terminar, "Criar todos" cria um produto novo
+pra cada item da lista, todos com o mesmo preco/quantidade configurados,
+prontos pra ajustar individualmente depois se precisar. Pensado pra vender
+uma aba inteira de um mod (ex: um mod de moveis com ~100 itens) sem
+digitar item por item, mas ainda escolhendo manualmente quais entram.
 
 
 --------------------------------------------------
@@ -554,7 +572,7 @@ As duas telas tem um botao "Abrir pasta" pra achar os arquivos rapido.
 
 
 --------------------------------------------------
-**18. INTEGRACAO COM LUMERIA TERRITORIES (opcional)**
+18. INTEGRACAO COM LUMERIA TERRITORIES (opcional)
 --------------------------------------------------
 
 So funciona se o mod Lumeria Territories estiver instalado junto. Sem ele,
@@ -629,7 +647,113 @@ moeda/quantidade especifica.
 
 
 --------------------------------------------------
-**20. DICAS RAPIDAS**
+20. HALL OF LEGENDS, ESTATISTICAS E RANKINGS
+--------------------------------------------------
+
+Tres sistemas separados, todos administrados por comando (OP, nivel 2):
+
+ESTATISTICAS DE JOGADOR: cada jogador acumula automaticamente numeros como
+dinheiro ganho/gasto, itens comprados/vendidos, quests completadas, chefes
+derrotados, mortes, blocos quebrados/colocados, dimensoes visitadas, peixes
+pescados, colheitas colhidas, arvores cortadas e distancia percorrida - sem
+nada pra configurar, e tudo automatico (compras/vendas em loja, entrega de
+quest, e uma serie de eventos do proprio Minecraft).
+
+Comandos de debug:
+  /livingtales stats set <jogador> <chave> <valor>
+  /livingtales stats get <jogador> <chave>
+  /livingtales stats top <chave> <quantidade>
+
+RANKINGS: le as estatisticas acima e monta um Top N. Rode
+"/livingtales rankings" pra abrir uma tela onde voce liga/desliga quais
+estatisticas ficam "visiveis" (pensado pra uma futura vitrine de rankings
+dentro do jogo - por enquanto o unico jeito de consultar e pelo comando
+"stats top" acima).
+
+HALL OF LEGENDS: registros PERMANENTES de "primeiro jogador a completar X"
+(ex: primeira campanha Vanilla, primeiro chefe do Aether, etc). Uma vez que
+uma categoria tem um dono, ela nunca e sobrescrita automaticamente - nem
+rodando o comando de novo pra mesma categoria.
+
+Rode "/livingtales hall" (sem argumentos) pra abrir a tela de administracao:
+mostra as categorias ja premiadas + o nome de quem ganhou, e tem um campo
+de texto pra digitar uma categoria nova (pode ser qualquer nome) seguido
+de "Escolher Jogador", que abre a lista de jogadores online pra premiar.
+A skin real do jogador escolhido (a skin oficial da conta, nao uma skin
+customizada do mod) e buscada uma unica vez na Mojang no momento do
+registro e fica salva permanentemente com o recorde.
+
+Tambem existem os comandos de debug equivalentes:
+  /livingtales hall set <categoria> <jogador>
+  /livingtales hall get <categoria>
+
+CATEGORIAS AUTOMATICAS (objetivos): alem de premiar manualmente, uma categoria
+pode ter "objetivos" configurados - quando o PRIMEIRO jogador satisfizer
+todos eles (ou qualquer um deles, dependendo do modo escolhido), o mod
+premia esse jogador sozinho, sem precisar de admin. Na tela "/livingtales
+hall", digite o nome da categoria e clique em "Configurar Objetivos da
+Categoria Digitada" (ou, pra categoria que ja aparece na lista, use o botao
+"Objetivos" ao lado dela). Abre a mesma tela de objetivos das quests, com
+tres tipos disponiveis:
+  - Ter Item: jogador precisa ter X de um item no inventario (ex:
+    minecraft:nether_star).
+  - Matar Entidade: jogador precisa matar X de uma entidade (ex:
+    minecraft:ender_dragon, ou o id de um chefe modado como
+    aether:sun_spirit).
+  - Placar (Scoreboard): jogador precisa ter pontuacao >= X num objetivo de
+    scoreboard vanilla (/scoreboard objectives add ...).
+O botao "Complete when: All/Any" alterna entre "precisa completar todos os
+objetivos" e "qualquer um deles ja vale". Categorias com objetivos ainda
+podem ser premiadas manualmente a qualquer momento - vale o que acontecer
+primeiro.
+
+Ja vem com uma tag de chefes pre-populada (blocos/entidades modadas do seu
+pacote de mods - Aether, Twilight Forest, Mowzie's Mobs, L_Ender's
+Cataclysm) em data/livingtales/tags/entity_types/boss_mobs.json, usada
+tanto pela estatistica "bosses_defeated" quanto disponivel pra usar em
+objetivos do tipo "Matar Entidade".
+
+CATEGORIA PRA "QUEM ESTA EM 1 LUGAR" (ex: money_earned): os objetivos
+(Ter Item/Matar Entidade/Placar) NAO enxergam as Estatisticas de Jogador
+(money_earned, quests_completed, etc) - aquilo e o sistema de Rankings,
+que e completamente separado. Pra premiar quem esta no topo de uma
+estatistica AGORA, use o campo "Chave da estatistica" (na mesma tela
+"/livingtales hall", do lado do campo de categoria) + botao "Premiar
+Lider do Ranking". Isso e um retrato do momento - se outro jogador
+ultrapassar depois, a categoria ja estara travada com quem venceu antes
+(Hall of Legends nunca muda de dono sozinho). Equivalente por comando:
+  /livingtales hall snapshot <categoria> <chave_da_estatistica>
+
+PLAYER MANNEQUIN (item/bloco): um manequim que exibe a skin real de quem
+ganhou uma categoria do Hall of Legends. Pegue o item "Manequim de
+Jogador" (/give) e coloque no chao. Como OP, agache e clique com o botao
+direito no manequim ja colocado pra abrir a tela de vincular categoria -
+digite o nome exato da categoria (a mesma usada no Hall of Legends) e
+salve. Qualquer jogador clicando normalmente (sem agachar) no manequim ve
+uma tela somente-leitura com nome, data da conquista e idade do mundo na
+epoca. Se a categoria ainda nao foi premiada, o manequim fica sem skin
+visivel ate alguem ganhar aquela categoria - nao precisa recolocar o
+bloco depois, ele sempre mostra o titular atual.
+
+Categoria com problema? Cada categoria (na lista da tela ou digitada no
+campo) tem um botao "X" do lado pra remover ela por completo (titular
+premiado e objetivos configurados, os dois juntos) - util pra corrigir
+teste/engano, ja que normalmente o Hall of Legends nunca deixa trocar de
+dono sozinho. Equivalente por comando:
+  /livingtales hall remove <categoria>
+
+QUADRO DE RANKING (item/bloco "livingtales:ranking_board"): mostra o Top N
+de qualquer estatistica, ao vivo (os numeros sao sempre lidos na hora que
+alguem abre o quadro, nunca ficam desatualizados). Pegue o item, coloque
+no chao, agache e clique com o botao direito (OP) pra configurar: digite a
+chave da estatistica (ex: money_earned, quests_completed, bosses_defeated)
+e quantos colocados exibir (padrao 10). Qualquer jogador clicando normal
+(sem agachar) ve a lista atual, centralizada, com o nome amigavel da
+estatistica no cabecalho (ex: "Money Earned" em vez de "money_earned").
+
+
+--------------------------------------------------
+21. DICAS RAPIDAS
 --------------------------------------------------
 
 - Toda tela de lista com scroll aceita rolar o mouse.
