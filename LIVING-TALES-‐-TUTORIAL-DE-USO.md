@@ -68,7 +68,7 @@ Tudo que voce mexe dentro de uma aba e salvo automaticamente ao clicar em
 
 
 --------------------------------------------------
-3. PERFIL
+**3. PERFIL**
 --------------------------------------------------
 
 Campos livres: Profissao, Humor, Personalidade. Sao so texto, aparecem como
