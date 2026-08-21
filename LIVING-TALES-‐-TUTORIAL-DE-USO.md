@@ -8,7 +8,7 @@ skins/estruturas nas pastas certas).
 
 
 --------------------------------------------------
-1. ITENS DO MOD
+**1. ITENS DO MOD**
 --------------------------------------------------
 
 - Vara de Edicao (livingtales:npc_editor)
